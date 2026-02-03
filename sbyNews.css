@@ -1,0 +1,251 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Koulen&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --pd-main : calc(100% - 87.5%);
+    --red-color: #fa1939;
+}
+header{
+    background-color: #161616;
+    padding-inline: var(--pd-main);
+    padding-block: 18px;
+
+    .logo{
+        width: 82px;
+    }
+}
+.nav{
+    background-color: var(--red-color);
+    padding-inline: var(--pd-main);
+
+    ul{
+        display: flex;
+        list-style: none;
+        align-items: center;
+        
+        li a{
+            text-decoration: none;
+            padding: 8px 20px;
+            display: block;
+            font-family: "Koulen", sans-serif;
+            font-size: 19px;
+            color: #fed1d7;
+            transition: all 200ms ease-in-out;
+
+        }
+        li:first-child a{
+            background-color: #d90c16;
+            color: white;
+            font-weight: bold;
+        }
+        a:hover{
+            color: white;
+        }
+    }
+}
+.section1{
+    display: flex;
+    height: 510px;
+    padding-inline: var(--pd-main);
+    gap: 10px;
+    margin-top: 15px;
+
+    .feature-post{
+        width: 70%;
+        background-color: blue;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        
+        .m1{
+            display: flex;
+            height:  50%;
+            width: 100%;
+
+        }
+        .m2{
+            display: flex;
+            height:  50%;
+            width: 100%;
+        }
+        .left-post{
+            width: 60%;
+            height: 100%;
+            background-color: yellow;
+            position: relative;
+
+            img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            .title{
+                height: 85%;
+                position: absolute;
+                width: 100%;
+                top: 0;
+                padding-inline: 15px;
+                overflow: hidden;
+
+                h3{
+                    color: white;
+                    font-family: "Battambang", system-ui;
+                    position: absolute;
+                    top: 60%;
+                    transition: all 400ms ease-in-out;
+                }
+                p{
+                    top: 100%;
+                    color: white;
+                    position: absolute;
+                     font-family: "Battambang", system-ui;
+                    font-size: 14px;
+                    font-weight: normal;
+                    transition: all 400ms ease-in-out;
+                }
+            }
+            .date{
+                height: 15%;
+                padding-block: 8px;
+                width: 100%;
+                position: absolute;
+                top: 85.4%;
+                background-color: rgba(0, 0, 0, 0.159);
+                color: white;
+                padding-inline: 15px;
+                font-family: "Battambang", system-ui;
+                font-size: 12px;
+
+            }
+            .dark{
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.352));
+                transition: 400ms all ease-in-out;
+            }
+            .clip-part{
+                padding: 5px 10px;
+                padding-right: 30px;
+                font-family: 'battambang', sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                color: white;
+                clip-path: polygon(0 0, 75% 0, 100% 100%, 0% 100%);
+                background-color: #4390f8;
+                position: absolute;
+                top: 10px;
+            }
+        }
+        .left-post:hover {
+            
+            h3{
+                top: 40%;
+                color: var(--red-color);
+            }
+            p{
+                top: 75%;
+            }
+            .dark{
+                background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.808),  rgba(0, 0, 0, 0.551));
+            }
+        }
+
+        .right-post{
+            width: 40%;
+            height: 100%;
+            background-color: plum;
+            position: relative;
+
+             img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            .title{
+                height: 85%;
+                position: absolute;
+                width: 100%;
+                top: 0;
+                padding-inline: 15px;
+                overflow: hidden;
+
+                h3{
+                    color: white;
+                    font-family: "Battambang", system-ui;
+                    position: absolute;
+                    top: 50%;
+                    transition: all 400ms ease-in-out;
+                }
+                p{
+                    top: 100%;
+                    color: white;
+                    position: absolute;
+                    font-family: "Battambang", system-ui;
+                    font-size: 14px;
+                    font-weight: normal;
+                    transition: all 400ms ease-in-out;
+                }
+            }
+            .date{
+                height: 15%;
+                padding-block: 8px;
+                width: 100%;
+                position: absolute;
+                top: 85.4%;
+                background-color: rgba(0, 0, 0, 0.159);
+                color: white;
+                padding-inline: 15px;
+                font-family: "Battambang", system-ui;
+                font-size: 12px;
+
+            }
+            .dark{
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.352));
+                transition: 400ms all ease-in-out;
+            }
+        }
+         .right-post:hover {
+            
+            h3{
+                top: 25%;
+                color: var(--red-color);
+            }
+            p{
+                top: 75%;
+            }
+            .dark{
+                background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.808),  rgba(0, 0, 0, 0.551));
+            }
+        }
+    }
+    .ads{
+        width: 30%;
+        height: 100%;
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+
+        .top{
+            width: 100%;
+            height: 50%;
+            background-color: rgb(205, 205, 205);
+        }
+        .bottom{
+            width: 100%;
+            height: 50%;
+            background-color: rgb(205, 205, 205);
+        }
+    }
+}
